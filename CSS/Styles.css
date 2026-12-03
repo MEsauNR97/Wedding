@@ -1217,6 +1217,20 @@ i {
     margin: 0 auto;
     line-height: var(--line-height-relaxed);
 }
+/* Aviso destacado (sin alcohol) */
+.event-message--notice {
+    margin: 2rem auto 0;
+    padding: 1.25rem 1.5rem;
+    background: var(--color-accent-light);
+    border: 2px solid var(--color-primary);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    color: var(--color-secondary-dark);
+    font-style: normal;
+    font-weight: var(--font-weight-semibold);
+}
+
+
 
 /* Dress Code Section - Tarjeta individual */
 .section--dress-code {
